@@ -19,6 +19,12 @@ npm run build
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+
+In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Push the deployment workflow to `main`. It builds and publishes `dist/` on each push to `main`. You can also run it from the **Actions** tab.
+
+Open the site URL shown by the successful **Deploy wedding RSVP to GitHub Pages** run. The Vite build uses relative asset URLs so the invitation works under the repository path.
+
 ## Event configuration
 
 Edit [`src/config/wedding.ts`](src/config/wedding.ts). Page copy lives in [`src/copy.ts`](src/copy.ts); styles live in [`src/styles.css`](src/styles.css).
@@ -57,6 +63,6 @@ Language choices update the document language, headings, labels, title, URL, and
 4. Add the responder URL, RSVP deadline, and personal greetings. Test the form on a signed-out phone and laptop, including submit, edit, decline, and closed states.
 5. Validate names and duplicates against the invitation list. Forwarded links and prefilled names are not authorization.
 6. Connect the database later through a supported integration and verify end-to-end persistence before claiming it exists. No database or synchronization code is included here.
-7. Deploy the static `dist/` output to your selected host. Nothing has been published by this project setup. The page is marked `noindex, nofollow`; this discourages indexing, not access.
+7. Deploy the static `dist/` output and verify the published invitation. GitHub Pages serves the site publicly. The `noindex, nofollow` tag discourages search engine indexing.
 
 See [`docs/plan.md`](docs/plan.md), [`DESIGN.md`](DESIGN.md), and [`docs/google-forms-setup.md`](docs/google-forms-setup.md) for scope, design decisions, and Google Forms configuration.
