@@ -1,0 +1,402 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "lang": "en",
+    "measures": [
+      {
+        "y": 144,
+        "first": 0.12,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.979778, 0, 0, 0.979778, 0, 0)",
+        "top": 709,
+        "overflow": 0
+      },
+      {
+        "y": 305,
+        "first": 0.508758,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.932595, 0, 0, 0.932595, 0, 0)",
+        "top": 548,
+        "overflow": 0
+      },
+      {
+        "y": 465,
+        "first": 1,
+        "second": 0.621422,
+        "note": 0.153821,
+        "scale": "matrix(0.885704, 0, 0, 0.885704, 0, 0)",
+        "top": 388,
+        "overflow": 0
+      },
+      {
+        "y": 634,
+        "first": 1,
+        "second": 1,
+        "note": 0.964259,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 245,
+        "overflow": 0
+      },
+      {
+        "y": 752,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 245,
+        "overflow": 0
+      },
+      {
+        "y": 904,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 101,
+        "overflow": 0
+      },
+      {
+        "y": 1064,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -59,
+        "overflow": 0
+      },
+      {
+        "y": 465,
+        "first": 1,
+        "second": 0.621422,
+        "note": 0.153821,
+        "scale": "matrix(0.885704, 0, 0, 0.885704, 0, 0)",
+        "top": 388,
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "lang": "en",
+    "measures": [
+      {
+        "y": 198,
+        "first": 0.133559,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.968082, 0, 0, 0.968082, 0, 0)",
+        "top": 756,
+        "overflow": 0
+      },
+      {
+        "y": 369,
+        "first": 0.656059,
+        "second": 0.222463,
+        "note": 0.15,
+        "scale": "matrix(0.92062, 0, 0, 0.92062, 0, 0)",
+        "top": 585,
+        "overflow": 0
+      },
+      {
+        "y": 540,
+        "first": 1,
+        "second": 0.779796,
+        "note": 0.372338,
+        "scale": "matrix(0.873159, 0, 0, 0.873159, 0, 0)",
+        "top": 414,
+        "overflow": 0
+      },
+      {
+        "y": 720,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 261,
+        "overflow": 0
+      },
+      {
+        "y": 846,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 261,
+        "overflow": 0
+      },
+      {
+        "y": 1008,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 108,
+        "overflow": 0
+      },
+      {
+        "y": 1179,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -63,
+        "overflow": 0
+      },
+      {
+        "y": 540,
+        "first": 1,
+        "second": 0.779796,
+        "note": 0.372338,
+        "scale": "matrix(0.873159, 0, 0, 0.873159, 0, 0)",
+        "top": 414,
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "lang": "ms",
+    "measures": [
+      {
+        "y": 454,
+        "first": 0.08,
+        "second": 0.08,
+        "note": 0.15,
+        "scale": "matrix(0.899763, 0, 0, 0.899763, 0, 0)",
+        "top": 477,
+        "overflow": 0
+      },
+      {
+        "y": 562,
+        "first": 0.936846,
+        "second": 0.701251,
+        "note": 0.15,
+        "scale": "matrix(0.8712, 0, 0, 0.8712, 0, 0)",
+        "top": 369,
+        "overflow": 0
+      },
+      {
+        "y": 670,
+        "first": 1,
+        "second": 0.999817,
+        "note": 0.860441,
+        "scale": "matrix(0.842637, 0, 0, 0.842637, 0, 0)",
+        "top": 261,
+        "overflow": 0
+      },
+      {
+        "y": 783,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 148,
+        "overflow": 0
+      },
+      {
+        "y": 863,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 68,
+        "overflow": 0
+      },
+      {
+        "y": 965,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -34,
+        "overflow": 0
+      },
+      {
+        "y": 1073,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -142,
+        "overflow": 0
+      },
+      {
+        "y": 670,
+        "first": 1,
+        "second": 0.999817,
+        "note": 0.860441,
+        "scale": "matrix(0.842637, 0, 0, 0.842637, 0, 0)",
+        "top": 261,
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "lang": "ms",
+    "measures": [
+      {
+        "y": 126,
+        "first": 0.12,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.987142, 0, 0, 0.987142, 0, 0)",
+        "top": 860,
+        "overflow": 0
+      },
+      {
+        "y": 320,
+        "first": 0.515373,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.93823, 0, 0, 0.93823, 0, 0)",
+        "top": 666,
+        "overflow": 0
+      },
+      {
+        "y": 515,
+        "first": 1,
+        "second": 0.63101,
+        "note": 0.167046,
+        "scale": "matrix(0.889066, 0, 0, 0.889066, 0, 0)",
+        "top": 471,
+        "overflow": 0
+      },
+      {
+        "y": 720,
+        "first": 1,
+        "second": 1,
+        "note": 0.977334,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 297,
+        "overflow": 0
+      },
+      {
+        "y": 863,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 297,
+        "overflow": 0
+      },
+      {
+        "y": 1047,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 123,
+        "overflow": 0
+      },
+      {
+        "y": 1242,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -72,
+        "overflow": 0
+      },
+      {
+        "y": 515,
+        "first": 1,
+        "second": 0.63101,
+        "note": 0.167046,
+        "scale": "matrix(0.889066, 0, 0, 0.889066, 0, 0)",
+        "top": 471,
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "lang": "ms",
+    "measures": [
+      {
+        "y": 257,
+        "first": 0.13242,
+        "second": 0.12,
+        "note": 0.15,
+        "scale": "matrix(0.949367, 0, 0, 0.949367, 0, 0)",
+        "top": 645,
+        "overflow": 0
+      },
+      {
+        "y": 403,
+        "first": 0.655195,
+        "second": 0.221571,
+        "note": 0.15,
+        "scale": "matrix(0.906883, 0, 0, 0.906883, 0, 0)",
+        "top": 499,
+        "overflow": 0
+      },
+      {
+        "y": 549,
+        "first": 1,
+        "second": 0.779194,
+        "note": 0.371517,
+        "scale": "matrix(0.864398, 0, 0, 0.864398, 0, 0)",
+        "top": 353,
+        "overflow": 0
+      },
+      {
+        "y": 703,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 223,
+        "overflow": 0
+      },
+      {
+        "y": 810,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 223,
+        "overflow": 0
+      },
+      {
+        "y": 949,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": 92,
+        "overflow": 0
+      },
+      {
+        "y": 1094,
+        "first": 1,
+        "second": 1,
+        "note": 1,
+        "scale": "matrix(0.84, 0, 0, 0.84, 0, 0)",
+        "top": -53,
+        "overflow": 0
+      },
+      {
+        "y": 549,
+        "first": 1,
+        "second": 0.779194,
+        "note": 0.371517,
+        "scale": "matrix(0.864398, 0, 0, 0.864398, 0, 0)",
+        "top": 353,
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  }
+]

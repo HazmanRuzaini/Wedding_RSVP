@@ -1,0 +1,35 @@
+﻿const {chromium}=require(process.env.LOCALAPPDATA+'/npm-cache/_npx/9833c18b2d85bc59/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});
+try{await Promise.all([[390,844],[1440,900],[768,1024]].map(async ([width,height])=>{
+ const p=await b.newPage({viewport:{width,height},isMobile:width<900,hasTouch:width<900});
+ p.setDefaultTimeout(7000);
+ await p.addInitScript(()=>{document.addEventListener('animationend',e=>{if(e.animationName==='part-curtain')window.curtainTime=e.elapsedTime})});
+ await p.goto('http://127.0.0.1:5192/?lang='+(width===768?'ms':'en'));
+ await p.waitForSelector('.curtain');await p.evaluate(()=>document.fonts.ready);
+ const path='output/playwright/invitation/no-preference/'+width+'-live';
+ await p.waitForFunction(()=>document.getAnimations().some(a=>a.animationName==='part-curtain'&&a.currentTime>2860));
+ await p.screenshot({path:path+'-before.png'});
+ await p.waitForSelector('.curtain',{state:'detached'});
+ await p.screenshot({path:path+'-after.png'});
+ console.log(width,await p.evaluate(()=>[getComputedStyle(document.querySelector('.ampersand .stem')).strokeDashoffset,getComputedStyle(document.querySelector('.ampersand .leaves')).clipPath]));
+ await p.mouse.wheel(0,120);await p.waitForTimeout(100);
+ await p.screenshot({path:path+'-scroll.png'});
+ await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+ assert.equal(await p.evaluate(()=>window.curtainTime),3.2);
+ await p.keyboard.press('Tab');assert(await p.locator('.skip-link').evaluate(el=>el===document.activeElement));
+ await p.keyboard.press('Enter');
+ await p.keyboard.press('Tab');assert(await p.locator('.invitation-paper .button').evaluate(el=>el===document.activeElement));
+ await p.keyboard.press('Enter');await p.waitForFunction(()=>location.hash==='#rsvp'&&Math.abs(document.querySelector('#rsvp').getBoundingClientRect().top-96)<3);
+ console.log(width,await p.locator('#rsvp-title').ariaSnapshot());
+ await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+ await p.waitForTimeout(200);
+ await p.mouse.move(180,300);
+ await p.mouse.wheel(0,450);await p.waitForTimeout(320);
+ const a=await p.evaluate(()=>[scrollY,getComputedStyle(document.querySelector('.invitation-paper')).transform]);
+ await p.mouse.wheel(0,-450);await p.waitForTimeout(320);
+ const c=await p.evaluate(()=>[scrollY,getComputedStyle(document.querySelector('.invitation-paper')).transform]);
+ console.log(width,a,c);
+ assert(a[0]>c[0]&&a[1]!==c[1]);
+ await p.close();
+}))}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1})
