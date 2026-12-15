@@ -11,17 +11,20 @@ The user approved nude tones, champagne gold, and white contrast; elegant serif 
 | Background | Warm white `#fffdfa`, ivory `#f8f4ee` | A paper invitation rather than an application dashboard. |
 | RSVP surface | Nude `#eee4d9` | Marks the transition from event information to the guest's reply. |
 | Main text | Warm brown `#43362e` | Clear reading without harsh black. |
+| Display text and primary actions | Navy `#243e5a` | Links the names and headings to the RSVP action. |
+| Button hover and schedule | Dusty blue `#466586`, pale blue `#edf2f6` | Echoes the flowers while keeping the rest of the paper warm. |
 | Secondary text | `#705d50` | Readable supporting information. |
 | Champagne accent | `#765a30` | A darker gold for readable labels, rules, and focus indicators. |
 | Decorative rules | `#d4c3ae` | Stationery framing; not relied on to identify interactive controls. |
 | Headings | Cormorant Garamond | Formal invitation character and a distinct typographic focal point. |
 | Body | DM Sans | Legible bilingual instructions and navigation. |
 
-Fonts are installed locally through Fontsource and bundled into the build. No external font service or image request is needed to view the initial invitation.
+Fonts are installed locally through Fontsource. The build includes both fonts and the two transparent WebP watercolours in `src/assets`.
 
 ## Composition and interaction
 
 - A fine double-rule invitation frame and a large italic ampersand provide the repeated identity motif. They do not represent a fabricated personal logo.
+- Dusty blue roses and ivory peonies frame the lower corners of the invitation, in front of the curtains. A lighter anemone and forget-me-not divider marks the programme and closing note. Both are decorative and leave the text and controls unobstructed.
 - The couple's names anchor the opening. They stay explicitly identified as placeholders until configured.
 - Event details use a definition list; the programme has a timeline only when real entries exist. Empty programme and location states are honest content, not fictional times or a fake map.
 - Layouts reflow across narrow phones, medium widths, and laptops. A labelled mobile menu and prominent RSVP anchor keep the primary task reachable.
